@@ -1,0 +1,1 @@
+Some details about MongoDB that I would have liked to know when learning it
